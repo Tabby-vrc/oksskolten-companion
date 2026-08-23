@@ -1,0 +1,12 @@
+services:
+  companion:
+    build: .
+    restart: unless-stopped
+    expose:
+      - "80"
+    networks:
+      - internal
+
+networks:
+  internal:
+    driver: bridge
