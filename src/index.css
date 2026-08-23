@@ -1,0 +1,48 @@
+:root {
+  --ink: #14161c;
+  --surface: #1b1e26;
+  --surface-2: #22262f;
+  --paper: #e9e6dd;
+  --muted: #8b8fa3;
+  --glacier: #7fa8c9;
+  --ember: #d98f52;
+  --line: #2c303b;
+  --bg: #0a0b0d;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--paper);
+  font-family: 'Source Serif 4', serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', monospace;
+}
